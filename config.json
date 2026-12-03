@@ -1,6 +1,6 @@
 {
   "handle": "@ShaneLykins",
-  "auto_post": false,
+  "auto_post": true,
   "posts_per_day": 2,
   "browse_sessions_per_day": 2,
   "posting_windows_pst": [
