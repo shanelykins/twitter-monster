@@ -1,6 +1,8 @@
 # X Pipeline Run
 
-Find what's working on AI/growth X → write drafts in Shane's voice.
+Find REAL posts doing well in AI/agents/startups → remix with Shane's voice.
+
+**CRITICAL: Every draft must trace back to a real post in inspo/. No making things up.**
 
 ## Steps
 
@@ -33,8 +35,11 @@ Find what's working on AI/growth X → write drafts in Shane's voice.
 - 12:00-1:00 PM
 - 2:00-4:00 PM
 
-## Voice (compressed)
-Punchy. "I shipped X in Y minutes" energy. Slight sass. No fluff. No emoji.
+## Voice
+- Confident but not cocky
+- "I shipped X" energy, never self-deprecating
+- Topics: AI, agents, startups, shipping fast
+- No fluff, no emoji
 
 ## Never Post
 Client names, politics, negative mentions of people/companies.

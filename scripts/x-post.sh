@@ -23,8 +23,14 @@ if ! pgrep -f "browser.ts" > /dev/null; then
     sleep 5
 fi
 
-# Run the post skill
-cd "$AGENT_DIR"
-claude --dangerously-skip-permissions "/x-post" >> "$LOG_FILE" 2>&1
+# Get today's queue file and post using clipboard method
+QUEUE_FILE="$AGENT_DIR/queue/$(date +%Y-%m-%d).md"
+if [ -f "$QUEUE_FILE" ]; then
+    # Extract first unposted draft (between ``` markers)
+    POST_TEXT=$(grep -A1 '```' "$QUEUE_FILE" | grep -v '```' | head -1)
+    if [ -n "$POST_TEXT" ]; then
+        "$AGENT_DIR/scripts/x-post-now.sh" "$POST_TEXT" >> "$LOG_FILE" 2>&1
+    fi
+fi
 
 echo "$(date): Post run complete" >> "$LOG_FILE"

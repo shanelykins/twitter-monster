@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-03",
+  "sources": [
+    {
+      "account": "@karpathy",
+      "post": "It is hard to communicate how much programming has changed due to AI in the last 2 months: not gradually and over time in the 'progress as usual' way, but specifically this last December. Coding agents basically didn't work before December and basically work since.",
+      "engagement": "viral",
+      "hook_type": "curiosity_gap + specific_timeframe",
+      "why_works": "Bold specific claim with exact timeframe. 'Hard to communicate' creates curiosity. Personal authority backing it."
+    },
+    {
+      "account": "@karpathy",
+      "post": "He hasn't hand-written a single line of code since December. 16 hours a day talking to agents. 10+ running in parallel. Anxious when tokens aren't being spent. He calls it 'AI psychosis.'",
+      "engagement": "viral",
+      "hook_type": "unexpected_contrast",
+      "why_works": "Specific numbers (16 hours, 10+ agents). New term 'AI psychosis' is quotable. Authentic vulnerability."
+    },
+    {
+      "account": "@levelsio",
+      "post": "Guy is stuck with 9 to 5, expensive rent and no product market fit for his side project. Guy quits his job, leaves the UK and moves to South East Asia. Just 3 days later, guy hits the jackpot and makes $20K for his new project.",
+      "engagement": "high",
+      "hook_type": "story_tweet",
+      "why_works": "Classic transformation story. Specific numbers ($20K, 3 days). Aspirational but concrete."
+    },
+    {
+      "account": "@levelsio (via fireship)",
+      "post": "Indie hackers may be the first type of developer to go extinct. The classic indie hacking playbook: learn to code → find a niche → ship a micro-SaaS → build in public → post MRR screenshots.",
+      "engagement": "high",
+      "hook_type": "contrarian_take",
+      "why_works": "Provocative claim about extinction. Challenges established playbook. Makes reader question their approach."
+    },
+    {
+      "account": "@theneurondaily",
+      "post": "AI may be rewriting the indie hacker playbook. As coding becomes more accessible, the moat shifts from execution to product taste, distribution, and differentiated ideas. Building is getting cheaper. Standing out isn't.",
+      "engagement": "medium-high",
+      "hook_type": "one_liner_truth_bomb",
+      "why_works": "Sharp contrast at end. 'Building is getting cheaper. Standing out isn't.' Quotable."
+    },
+    {
+      "account": "@gothburz (satirical but viral)",
+      "post": "Last month I founded an AI startup. I can't code. That used to be a problem. Now it's a 'founder advantage.' I call myself a 'vibe coder.'",
+      "engagement": "viral",
+      "hook_type": "unexpected_contrast",
+      "why_works": "Flips weakness into strength. 'Can't code' → 'founder advantage' is a great flip. Self-aware."
+    },
+    {
+      "account": "@myfear (Markus Eisele)",
+      "post": "Agentic coding will 10x developers. It does. It 10x's the code, the bugs, and the number of people who have to pretend they understand the diff.",
+      "engagement": "viral",
+      "hook_type": "contrarian_humor",
+      "why_works": "Setup validates hype, punchline undercuts it. Relatable frustration. Dark humor."
+    },
+    {
+      "account": "@brian_armstrong",
+      "post": "AI is changing how we work. Over the past year, I've watched engineers use AI to ship in days what used to take a team weeks. Non-technical teams are now shipping production code.",
+      "engagement": "high",
+      "hook_type": "bold_specific_claim",
+      "why_works": "Authority (CEO). Specific transformation (days vs weeks). Validates non-technical builders."
+    },
+    {
+      "account": "@kloss_xyz",
+      "post": "do you understand what just shipped? over a million cloud computers spun up for AI agents in under a month.",
+      "engagement": "high",
+      "hook_type": "curiosity_gap",
+      "why_works": "Direct question hooks reader. Specific number (million). Urgency/excitement tone."
+    },
+    {
+      "account": "Greg Isenberg",
+      "post": "Every AI right now is a 'yes man,' and I'm soooo tired of it.",
+      "engagement": "high",
+      "hook_type": "emotional_authenticity",
+      "why_works": "Personal frustration relatable. Contrarian stance on AI. Implies he has solution."
+    },
+    {
+      "account": "Addy Osmani",
+      "post": "The 10x or 100x version of a goal may be more achievable with current models than people assume, precisely because the ambition changes what the agent even attempts.",
+      "engagement": "medium-high",
+      "hook_type": "contrarian_insight",
+      "why_works": "Counterintuitive claim. Challenges conventional thinking about goal-setting with AI."
+    },
+    {
+      "account": "Lauren Tan (viral)",
+      "post": "Prompts should feel a little delusional. 'Make this 100x faster.' 'Delete half the codebase without breaking anything.'",
+      "engagement": "viral",
+      "hook_type": "contrarian_advice",
+      "why_works": "New framework 'delusional prompting'. Specific examples. Permission to be ambitious."
+    }
+  ]
+}

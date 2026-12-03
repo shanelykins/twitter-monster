@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-03",
+  "patterns": {
+    "winning_hooks": [
+      "Specific timeframes: 'since December', '3 days later', 'in days what used to take weeks'",
+      "Flip the script: weakness → strength ('can't code' → 'founder advantage')",
+      "Sharp contrasts at end: 'Building is getting cheaper. Standing out isn't.'",
+      "Emotional authenticity: 'I'm soooo tired of it', 'AI psychosis'",
+      "Provocative claims: 'first to go extinct', '10x the bugs'"
+    ],
+    "formats_working": [
+      "One-liner truth bombs with sharp contrast",
+      "Story tweets with specific numbers",
+      "Contrarian takes that challenge conventional wisdom",
+      "Dark humor about AI hype vs reality"
+    ],
+    "themes_hot_right_now": [
+      "Coding agents actually working now (the December shift)",
+      "Non-technical people shipping production code",
+      "The gap between AI hype and reality",
+      "Speed compression (weeks → days → hours)",
+      "New mental models for AI work ('delusional prompting', 'AI psychosis')"
+    ]
+  },
+  "angles_for_shane": [
+    {
+      "angle": "The non-technical advantage flip",
+      "why_authentic": "Shane is literally a PM who ships with AI. His 'cooked' post already proved this resonates.",
+      "hook_direction": "Being non-technical used to be a handicap. Now it's forcing me to..."
+    },
+    {
+      "angle": "Speed compression personal experience",
+      "why_authentic": "He set up OAuth in 15 minutes. He switched tools in 30 minutes. Real stories.",
+      "hook_direction": "Specific thing that used to take X, now takes Y"
+    },
+    {
+      "angle": "AI agents doing grunt work",
+      "why_authentic": "GrowthMaxxing's thesis. 50+ videos/month via AI-powered briefs.",
+      "hook_direction": "AI handles the grunt work. Humans make the decisions."
+    },
+    {
+      "angle": "Tool displacement speed",
+      "why_authentic": "Whispr → Granola in 30 minutes. Lived experience.",
+      "hook_direction": "The half-life of AI tools is getting shorter"
+    },
+    {
+      "angle": "Sharp contrast one-liner",
+      "why_authentic": "His 'cooked/cooking' post format worked well (6.4K views, 75 likes)",
+      "hook_direction": "X is dead. Y is [verb]ing."
+    },
+    {
+      "angle": "Delusional prompting validation",
+      "why_authentic": "He uses Claude Code daily with ambitious asks",
+      "hook_direction": "Tried asking Claude to do [ambitious thing]. It worked."
+    }
+  ],
+  "selected_angles": [
+    "Speed compression (OAuth/tool setup that used to take weeks)",
+    "Non-technical founder advantage flip",
+    "Sharp contrast one-liner (following 'cooked' format)",
+    "AI grunt work thesis (humans make decisions)"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-03",
+  "drafts": [
+    {
+      "id": 1,
+      "text": "Set up OAuth in 15 minutes last week. Used to take 2 weeks from engineering. The scary part? I didn't understand half of what Claude wrote.",
+      "chars": 140,
+      "angle": "speed_compression",
+      "hook_type": "bold_specific_claim + vulnerability",
+      "reply_test": "Devs argue about shipping code you don't understand. Non-technical founders relate.",
+      "authenticity": "Real experience from shane-profile.md"
+    },
+    {
+      "id": 2,
+      "text": "Can't code. Used to be a problem. Now I ship features faster than when I had to explain what I wanted to engineers.",
+      "chars": 115,
+      "angle": "non_technical_advantage",
+      "hook_type": "unexpected_contrast",
+      "reply_test": "Engineers push back. Non-technical founders validate.",
+      "authenticity": "Core identity - PM who ships"
+    },
+    {
+      "id": 3,
+      "text": "Learning to code is optional. Learning to prompt is mandatory.",
+      "chars": 56,
+      "angle": "sharp_contrast",
+      "hook_type": "one_liner_truth_bomb",
+      "reply_test": "Classic debate. Coders disagree. Non-coders share.",
+      "authenticity": "Follows 'cooked/cooking' format that worked"
+    },
+    {
+      "id": 4,
+      "text": "AI does the grunt work. Humans make the calls. The companies that get this wrong are automating decisions and manually doing tasks.",
+      "chars": 135,
+      "angle": "ai_grunt_work_thesis",
+      "hook_type": "contrarian_framework",
+      "reply_test": "People argue about what should/shouldn't be automated.",
+      "authenticity": "GrowthMaxxing thesis"
+    }
+  ]
+}

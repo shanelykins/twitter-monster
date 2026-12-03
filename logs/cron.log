@@ -1,0 +1,63 @@
+Thu Dec  3 07:04:08 PST 2026: Starting morning run
+Thu Dec  3 08:23:05 PST 2026: Starting post run
+Thu Dec  3 08:23:05 PST 2026: Starting WozCode browser
+No approved drafts found. All drafts are marked `- [ ]` (unchecked), which means none have been approved for posting.
+
+**Status**: No posts to send.
+
+The queue file has 4 drafts from yesterday (2026-12-02), but none are marked with `[x]` for approval. To post:
+
+1. Open `/Users/shanelykins/x-agent/queue/2026-12-02.md`
+2. Change `- [ ]` to `- [x]` on the draft you want to post
+3. Run `/x-post` again
+
+Would you like me to approve one of these drafts for posting? Just tell me which one (1-4) and I'll mark it and post it.
+Thu Dec  3 09:24:07 PST 2026: Post run complete
+Pipeline complete. Here's your queue for today:
+
+---
+
+## Post 1 (Morning: 6-9 AM PST)
+```
+Can't code. Used to be a problem. Now I ship features faster than when I had to explain what I wanted to engineers.
+```
+Score: 9.2/10 — Flip format, 115 chars, strong reply potential
+
+---
+
+## Post 2 (Afternoon: 12-4 PM PST)
+```
+Set up OAuth in 15 minutes last week. Used to take 2 weeks from engineering. The scary part? I didn't understand half of what Claude wrote.
+```
+Score: 8.6/10 — Specific numbers, vulnerability hook, real story
+
+---
+
+**What's working right now** (from today's scout):
+- Karpathy's "AI psychosis" framing went viral
+- "Can't code is now a founder advantage" posts trending
+- Sharp contrasts like "Building is cheaper. Standing out isn't." 
+- Speed compression stories (weeks → minutes)
+
+**Files saved:**
+- `inspo/2026-12-03.json` — 12 high-performing posts
+- `inspo/2026-12-03-analysis.json` — patterns + selected angles
+- `queue/2026-12-03.md` — final queue with reasoning
+- `logs/runs.md` — updated
+Thu Dec  3 09:27:16 PST 2026: Morning run complete
+Thu Dec  3 14:47:03 PST 2026: Starting post run
+Thu Dec  3 14:47:03 PST 2026: Starting WozCode browser
+No approval status in the JSON either. The queue file has drafts but none are marked with `[x]` for approval.
+
+**No approved drafts to post.**
+
+The queue file `queue/2026-12-03.md` has 2 drafts ready (Post 1 and Post 2), but they aren't marked as approved with `- [x]`.
+
+To post, you'll need to approve drafts first. Would you like me to:
+1. Show you the drafts for review so you can approve them
+2. Add approval checkboxes to the queue format
+
+**Drafts ready for approval:**
+- **Post 1**: "Can't code. Used to be a problem. Now I ship features faster than when I had to explain what I wanted to engineers." (115 chars, 9.2/10)
+- **Post 2**: "Set up OAuth in 15 minutes last week. Used to take 2 weeks from engineering. The scary part? I didn't understand half of what Claude wrote." (140 chars, 8.6/10)
+Thu Dec  3 14:47:25 PST 2026: Post run complete

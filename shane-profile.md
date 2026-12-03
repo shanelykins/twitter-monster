@@ -52,3 +52,7 @@
 - Anything requiring code examples
 - Hot takes on AI safety/ethics (not his lane)
 - Crypto price stuff (mentioned HODL but not his core)
+- Self-deprecating endings that undermine competence (don't say "I didn't understand")
+
+## Tone Rule
+Confident, not self-doubting. "I shipped it" not "I shipped it but I don't know how it works."
