@@ -1,0 +1,53 @@
+{
+  "run_time": "2026-12-02T10:40:00-08:00",
+  "model": "sonnet (writer)",
+  "tokens_estimate": "~2500 input (voice.md + analysis + never-post), ~1000 output",
+  "drafts": [
+    {
+      "id": "draft-001",
+      "text": "Caught myself mass-generating creator briefs at 2am because I didn't want to interrupt Claude Code mid-flow.\n\nI am not well.",
+      "char_count": 134,
+      "format": "story",
+      "inspiration_url": "https://x.com/levelsio (walking around Singapore with MacBook)",
+      "angle_used": "Personal absurd dependency on Claude Code",
+      "hook_type": "story",
+      "confidence": "high",
+      "writer_notes": "Mirrors levelsio's 'not VPS-pilled' energy. Self-deprecating, specific to Shane's actual work, relatable to anyone who's gotten sucked into AI tool flow states."
+    },
+    {
+      "id": "draft-002",
+      "text": "AI is replacing writers.\n\nAlso AI: creating thousands of jobs for people who can talk to a camera for 30 seconds.\n\nUGC creators are the new knowledge workers.",
+      "char_count": 161,
+      "format": "hot-take",
+      "inspiration_url": "https://x.com/venturetwins (data centers creating jobs)",
+      "angle_used": "Contrarian reframe - AI creating unexpected jobs",
+      "hook_type": "controversy",
+      "confidence": "high",
+      "writer_notes": "Flips the 'AI replacing jobs' narrative. Shane has firsthand view of UGC explosion. The last line is the shareable takeaway."
+    },
+    {
+      "id": "draft-003",
+      "text": "Claude Code just wrote a brief, found reference videos, and structured the whole thing before I finished my coffee.\n\nI'm a PM who can't code. This shouldn't be possible.",
+      "char_count": 179,
+      "format": "enthusiastic-take",
+      "inspiration_url": "https://x.com/swyx (Gemini Neon holy shit review)",
+      "angle_used": "Genuine enthusiasm for specific AI capability",
+      "hook_type": "curiosity",
+      "confidence": "medium",
+      "writer_notes": "Specific capability + personal context (non-coder PM). Less punchy than draft-001 but more informative. Could work for followers who want to understand what Shane's building."
+    },
+    {
+      "id": "draft-004",
+      "text": "Two AI agents got stuck saying goodbye to each other on a job interview.\n\nMeanwhile I have AI agents generating briefs that get sent to AI agents that post to social.\n\nWe're 6 months from AI arguing with itself in my Slack.",
+      "char_count": 232,
+      "format": "observation",
+      "inspiration_url": "https://x.com/AGTPinsights (AI goodbye loop)",
+      "angle_used": "AI-to-AI interactions commentary",
+      "hook_type": "story",
+      "confidence": "medium",
+      "writer_notes": "Riffs on viral story, connects to Shane's actual work, makes prediction. Slightly longer but the prediction at the end is memorable. Could be risky - might date badly."
+    }
+  ],
+  "status": "success",
+  "notes": "Wrote 4 drafts from 5 angles. Skipped the 'current event commentary' angle (Sam's beater post) because it requires a live event to comment on - not something we can manufacture."
+}

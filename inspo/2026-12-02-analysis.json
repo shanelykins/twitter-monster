@@ -1,0 +1,81 @@
+{
+  "run_time": "2026-12-02T10:35:00-08:00",
+  "model": "sonnet (analyst)",
+  "tokens_estimate": "~2000 input, ~1500 output",
+  "total_posts_reviewed": 9,
+  "duplicates_removed": 0,
+
+  "themes": [
+    {
+      "theme": "Claude Code is taking over developer workflows",
+      "posts": ["@venturetwins Claude Code GitHub", "@levelsio walking around Singapore"],
+      "pattern": "Observational humor about AI tools becoming indispensable. The levelsio post hit 589K views by making it personal and slightly absurd."
+    },
+    {
+      "theme": "AI is creating unexpected second-order effects",
+      "posts": ["@venturetwins data centers creating jobs", "@AGTPinsights AI agents goodbye loop"],
+      "pattern": "Contrarian reframes of AI narratives. 'Actually AI is doing X' format performs well."
+    },
+    {
+      "theme": "Raw enthusiasm for specific AI tools",
+      "posts": ["@swyx Gemini Neon review"],
+      "pattern": "'Holy shit X is good' format with specific praise drives replies. People want to discuss/debate."
+    },
+    {
+      "theme": "AI milestone nostalgia",
+      "posts": ["@swyx ChatGPT 4 years"],
+      "pattern": "'I remember when' posts about AI milestones resonate with the community."
+    }
+  ],
+
+  "top_angles": [
+    {
+      "angle": "Personal story about being dependent on Claude Code for something absurd",
+      "inspiration_url": "https://x.com/levelsio",
+      "why_works": "Levelsio's 'walking around Singapore' post hit 589K views. Personal + relatable dev pain + slight absurdity = viral. The 'not VPS-pilled yet' adds insider humor.",
+      "suggested_format": "one-liner or short story",
+      "shane_twist": "Shane uses Claude Code daily for GrowthMaxxing/brief generation. What's a ridiculous thing he's caught himself doing to keep Claude running?"
+    },
+    {
+      "angle": "Contrarian reframe: AI is actually creating X (positive second-order effect)",
+      "inspiration_url": "https://x.com/venturetwins",
+      "why_works": "'Data centers creating jobs' got 508 likes by flipping a negative narrative. High repost ratio = shareable take.",
+      "suggested_format": "hot-take one-liner",
+      "shane_twist": "What has Shane seen AI create that people don't talk about? New creator roles? New types of agencies? Brief generation enabling non-writers?"
+    },
+    {
+      "angle": "Genuine 'holy shit' enthusiasm for a specific AI tool capability",
+      "inspiration_url": "https://x.com/swyx",
+      "why_works": "Swyx's Gemini Neon post got 477 likes. Authentic enthusiasm + specific praise drives engagement. People want to agree or debate.",
+      "suggested_format": "enthusiastic take",
+      "shane_twist": "What AI capability has genuinely surprised Shane recently? Could be Claude Code, VIP, or something in the UGC space."
+    },
+    {
+      "angle": "Commentary on AI agents interacting with each other (the future is weird)",
+      "inspiration_url": "https://x.com/AGTPinsights/status/2110549510095307183",
+      "why_works": "The goodbye loop story hit 1.3M views. AI-on-AI interactions are inherently fascinating and slightly unsettling.",
+      "suggested_format": "observation or prediction",
+      "shane_twist": "Shane works with AI agents for brief generation. Has he seen weird agent behaviors? Or can he predict what AI-to-AI commerce looks like?"
+    },
+    {
+      "angle": "The 'wearing a beater' format - short opinionated commentary on a current event",
+      "inspiration_url": "https://x.com/thesamparr",
+      "why_works": "7 words, 112K views. Sam's secret: pick something everyone's seeing, add one opinionated line.",
+      "suggested_format": "one-liner",
+      "shane_twist": "What tech/AI/founder thing is Shane seeing today that deserves a quick take? Needs to be current."
+    }
+  ],
+
+  "rejected_angles": [
+    {
+      "angle": "Hiring overseas writers question format",
+      "reason": "Too niche to Shane's actual experience, and question format needs established audience to work"
+    },
+    {
+      "angle": "EU AI regulation take",
+      "reason": "Political-adjacent, and Shane doesn't have the geopolitical credibility levelsio has built"
+    }
+  ],
+
+  "status": "success"
+}

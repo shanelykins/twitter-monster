@@ -1,0 +1,40 @@
+{
+  "handle": "@ShaneLykins",
+  "auto_post": false,
+  "posts_per_day": 2,
+  "browse_sessions_per_day": 2,
+  "posting_windows_pst": [
+    {"start": "06:00", "end": "07:00"},
+    {"start": "08:00", "end": "09:00"},
+    {"start": "12:00", "end": "13:00"},
+    {"start": "14:00", "end": "16:00"}
+  ],
+  "inspiration_accounts": [
+    "venturetwins",
+    "businessbarista",
+    "thesamparr",
+    "karpathy",
+    "swyx",
+    "mattshumer",
+    "levelsio",
+    "alexhormozi",
+    "justinwelsh",
+    "SahilBloom",
+    "naval",
+    "paulg",
+    "shl",
+    "lennysan",
+    "bcherny",
+    "rauchg",
+    "benaratame",
+    "JayClouse"
+  ],
+  "search_terms": [
+    "AI agents",
+    "UGC creator",
+    "founder growth",
+    "building in public",
+    "solopreneur"
+  ],
+  "max_subagents_per_run": 8
+}

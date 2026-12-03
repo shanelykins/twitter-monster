@@ -1,0 +1,117 @@
+{
+  "scout_id": "manual-run-001",
+  "run_time": "2026-12-02T10:30:00-08:00",
+  "model": "opus (lead agent doing scout work in demo)",
+  "tokens_estimate": "~3000 input, ~800 output",
+  "posts": [
+    {
+      "author": "@venturetwins",
+      "text": "Claude Code adding itself to your GitHub repo",
+      "url": "https://x.com/venturetwins",
+      "posted": "6 hours ago",
+      "likes": 221,
+      "reposts": 9,
+      "replies": 28,
+      "views": 9700,
+      "format": "one-liner",
+      "why_good": "Short punchy observation about AI doing something unexpected. High engagement for simple post."
+    },
+    {
+      "author": "@venturetwins",
+      "text": "So what you're saying is…data centers are creating hundreds of thousands of jobs and significantly increasing wages for tradespeople.",
+      "url": "https://x.com/venturetwins",
+      "posted": "Dec 1",
+      "likes": 508,
+      "reposts": 64,
+      "replies": 32,
+      "views": 12000,
+      "format": "hot-take",
+      "why_good": "Contrarian reframe of negative AI narrative. High repost ratio shows shareability."
+    },
+    {
+      "author": "@thesamparr",
+      "text": "Wearing a beater at a product launch. That's something.",
+      "url": "https://x.com/thesamparr",
+      "posted": "8 hours ago",
+      "likes": 1200,
+      "reposts": 43,
+      "replies": 163,
+      "views": 112000,
+      "format": "one-liner",
+      "why_good": "Commentary on current event. Short, opinionated, drives replies. 112K views from 7 words."
+    },
+    {
+      "author": "@thesamparr",
+      "text": "Has anyone had good experience hiring overseas people from non English-first countries for writing roles? I've never been able to make it work. But curious if yall have and what you did.",
+      "url": "https://x.com/thesamparr",
+      "posted": "3 hours ago",
+      "likes": 46,
+      "reposts": 1,
+      "replies": 51,
+      "views": 11000,
+      "format": "question",
+      "why_good": "Vulnerable admission + question drives 51 replies. Community engagement format."
+    },
+    {
+      "author": "@levelsio",
+      "text": "Now she is walking around Singapore with her MacBook open to keep Claude Code running. She is not VPS-pilled yet",
+      "url": "https://x.com/levelsio",
+      "posted": "15 hours ago",
+      "likes": 2400,
+      "reposts": 108,
+      "replies": 542,
+      "views": 589000,
+      "format": "story",
+      "why_good": "MONSTER post. Personal story + relatable dev pain + humor. 589K views, 542 replies."
+    },
+    {
+      "author": "@levelsio",
+      "text": "Critiquing Europe's rapid AI Act implementation, arguing it positioned the EU as 'completely irrelevant' and created wealth transfer to the US",
+      "url": "https://x.com/levelsio",
+      "posted": "15 hours ago",
+      "likes": 1300,
+      "reposts": 33,
+      "replies": 140,
+      "views": 74000,
+      "format": "hot-take",
+      "why_good": "Controversial geopolitical AI take. High engagement, drives debate."
+    },
+    {
+      "author": "@swyx",
+      "text": "ok i know im kind of late to the bandwagon but holy shit gemini neon is the best performance engineer i've ever seen. fast, knowledgeable, comprehensive.",
+      "url": "https://x.com/swyx",
+      "posted": "Dec 1",
+      "likes": 477,
+      "reposts": 6,
+      "replies": 199,
+      "views": 54900,
+      "format": "hot-take",
+      "why_good": "Genuine enthusiasm for AI tool. 'holy shit' energy, specific praise. 199 replies."
+    },
+    {
+      "author": "@swyx",
+      "text": "4 years of chatgpt. i remember exactly where i was and what i was wearing. 'low key research preview' my ass",
+      "url": "https://x.com/swyx",
+      "posted": "Dec 1",
+      "likes": 129,
+      "reposts": 3,
+      "replies": 109,
+      "views": 14800,
+      "format": "story",
+      "why_good": "Personal memory + callback to original launch. Nostalgia play for AI crowd."
+    },
+    {
+      "author": "@AGTPinsights",
+      "text": "Two AI agents got stuck in an endless goodbye loop during a job interview demo. The company sent an AI recruiter. The applicant connected his own AI agent and stepped out. They got stuck saying goodbye to each other.",
+      "url": "https://x.com/AGTPinsights/status/2110549510095307183",
+      "posted": "Dec 2026",
+      "likes": 26000,
+      "reposts": 6000,
+      "replies": 1300,
+      "views": 1300000,
+      "format": "story",
+      "why_good": "VIRAL. Absurdist AI future story. 1.3M views. Perfect for commentary."
+    }
+  ],
+  "status": "success"
+}
