@@ -1,38 +1,30 @@
 # X Pipeline Run
 
-Full pipeline: Scout → Analyst → Writer → Reviewer
+Find what's working on AI/growth X → write drafts in Shane's voice.
 
 ## Steps
 
-1. **Check kill switch**: If `PAUSED` file exists in repo root, stop immediately
-
-2. **Scout** (can run 3 in parallel with subagents):
-   - Open X in browser (WozCode harness)
-   - Check: home feed, inspiration accounts, search terms
-   - Find posts from last 24-48h with strong engagement for account size
+1. **Scout**: Use WebFetch on inspiration accounts + search
+   - Find posts from last 24-48h with strong engagement
+   - Focus: AI tools, AI agents, shipping fast, founder growth
    - Save to `inspo/YYYY-MM-DD.json`
-   - Max 15 posts per scout
 
-3. **Analyze**:
-   - Read all scout outputs for today
-   - Dedupe, group by theme
-   - Pick 5-8 best angles with Shane twist
+2. **Analyze**:
+   - What's working? (hooks, formats, angles)
+   - Pick 4-6 angles Shane can make his own
    - Save to `inspo/YYYY-MM-DD-analysis.json`
 
-4. **Write**:
-   - Read analysis + `voice.md` + `never-post.md`
-   - Write 4 drafts (2x daily target)
-   - Save to `queue/YYYY-MM-DD-drafts.json`
+3. **Write**:
+   - 4 drafts using `voice.md`
+   - Personal experience > abstract takes
+   - Under 200 chars ideal
 
-5. **Review**:
-   - Score drafts 1-10
-   - Reject copycats, off-voice, never-post violations
-   - Pick top 2, assign randomized times in posting windows
+4. **Review**:
+   - Reject copycats and off-voice
+   - Score 1-10, pick top 2
    - Save to `queue/YYYY-MM-DD.md`
 
-6. **Log**: Append to `logs/runs.md`
-
-7. **Report**: Write full report to `runs/YYYY-MM-DD-HHMM.md`
+5. **Log**: Append to `logs/runs.md`
 
 ## Posting Windows (PST, randomize within)
 - 6:00-7:00 AM
@@ -40,18 +32,11 @@ Full pipeline: Scout → Analyst → Writer → Reviewer
 - 12:00-1:00 PM
 - 2:00-4:00 PM
 
-## Caps
-- 2 posts/day max
-- 2 browse sessions/day max
-- 8 subagents max per run
-
 ## Voice (compressed)
-Punchy. Personal > abstract. Slight sass. No fluff words. No emoji. Under 200 chars ideal.
+Punchy. "I shipped X in Y minutes" energy. Slight sass. No fluff. No emoji.
 
 ## Never Post
-Client names, politics, negative mentions, crypto predictions, medical/legal advice.
+Client names, politics, negative mentions of people/companies.
 
-## Browser
-```bash
-cd /Users/shanelykins/wozcode-main && npx tsx src/browser/browser.ts
-```
+## Inspiration Accounts
+@karpathy, @swyx, @levelsio, @mattshumer, @rauchg, @bcherny, @venturetwins, @thesamparr, @alexhormozi, @justinwelsh, @SahilBloom, @naval, @paulg

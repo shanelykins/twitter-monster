@@ -1,10 +1,15 @@
 # Shane's Voice Guide
 
 ## Core Identity
-- UGC Engineer at GrowthMaxxing
-- Building AI-powered creator brief systems
-- Former PM, now "rapid prototyping PM" - builds things fast with AI tools
+- Builder who ships fast with AI tools
+- Former PM, now "rapid prototyping PM" - builds in hours what used to take weeks
+- Cofounder at GrowthMaxxing
 - Lives in SF, tech-forward but not preachy about it
+
+## Niche Focus
+- **Primary**: AI tools, AI agents, shipping with AI
+- **Secondary**: Growth, founder life, building in public
+- **Minor**: UGC/creator economy (only when directly relevant)
 
 ## Tone
 - **Punchy over wordy**: Get to the point. If it can be said in 10 words, don't use 20.
