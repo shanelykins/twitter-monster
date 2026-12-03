@@ -15,9 +15,10 @@ Find what's working on AI/growth X → write drafts in Shane's voice.
    - Save to `inspo/YYYY-MM-DD-analysis.json`
 
 3. **Write**:
-   - 4 drafts using `voice.md`
-   - Personal experience > abstract takes
-   - Under 200 chars ideal
+   - Read `great-posts.md` FIRST (hook formulas, formats, reply test)
+   - Then read `voice.md` and `shane-profile.md`
+   - 4 drafts, 120-130 chars ideal
+   - Apply reply test: "Would someone argue with this?"
 
 4. **Review**:
    - Reject copycats and off-voice
